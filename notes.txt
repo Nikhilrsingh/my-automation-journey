@@ -1,0 +1,16 @@
+=== DAY 1: 23 Dec 2026 ===
+
+What I completed today:
+1. Set up folder structure (my-automation-journey -> Day1).
+2. Built a basic HTML Form (index.html).
+3. Practiced typing (TypingClub Lessons 1-5).
+4. Used SUM and IF formulas in Google Sheets for Paid/Pending status.
+5. Pushed Day 1 code to GitHub.
+
+Key formulas to remember:
+- =SUM(A1:A3) -> Adds numbers together.
+- =IF(B2>0, "Paid", "Pending") -> Checks a condition and shows status.
+
+Plan for Tomorrow (Day 2):
+- Style the booking form using basic CSS.
+- Add a simple JavaScript alert when clicking the Submit button.
