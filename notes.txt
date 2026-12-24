@@ -14,3 +14,15 @@ Key formulas to remember:
 Plan for Tomorrow (Day 2):
 - Style the booking form using basic CSS.
 - Add a simple JavaScript alert when clicking the Submit button.
+
+
+=== DAY 2: 24 Dec 2026 ===
+Track: Automation
+Topics covered:
+- CSS Flexbox (display: flex, justify-content, align-items) to center a card
+- CSS Box Model, box-sizing: border-box, and button hover state
+- JavaScript DOM: getElementById(), addEventListener('submit'), e.preventDefault(), .trim()
+- Basic form validation using if/else + alert()
+- Google Sheets: COUNTIF() for conditional count, COUNTA() for non-empty cell count
+
+Next: Day 3 (Python Day 1/14 start + deeper JS & Sheets)
