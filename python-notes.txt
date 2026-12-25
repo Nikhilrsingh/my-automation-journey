@@ -1,0 +1,10 @@
+=== PYTHON DAY 1 OF 14 ===
+Topics covered:
+- print() and input() basics
+- input() always returns a string (str)
+- Type casting with int() and float()
+- f-strings for clean output formatting
+
+Programs built:
+- Greeting with name & age
+- Bill calculator (price * qty)

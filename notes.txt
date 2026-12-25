@@ -26,3 +26,13 @@ Topics covered:
 - Google Sheets: COUNTIF() for conditional count, COUNTA() for non-empty cell count
 
 Next: Day 3 (Python Day 1/14 start + deeper JS & Sheets)
+
+
+=== DAY 3: 25 Dec 2026 ===
+Topics covered:
+- JavaScript localStorage (setItem, getItem) with JSON.stringify & JSON.parse
+- Dynamic HTML table rendering using .map(), template literals, and .join()
+- form.reset() to clear inputs after submission
+- Google Sheets: SUMIF() for conditional totals (Paid vs Pending)
+
+Next: Day 4 (Delete button / status toggle + Python Day 2: if-else)
